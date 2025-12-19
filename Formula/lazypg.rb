@@ -5,21 +5,21 @@
 class Lazypg < Formula
   desc "A simple terminal UI for PostgreSQL"
   homepage "https://github.com/rebelice/lazypg"
-  version "0.1.0"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rebelice/lazypg/releases/download/v0.1.0/lazypg_0.1.0_darwin_amd64.tar.gz"
-      sha256 "9455067e5514153fa20e7cbad5d5ffd361f3f4cd6df2ec472ca98e6e5fa6e84f"
+      url "https://github.com/rebelice/lazypg/releases/download/v0.2.0/lazypg_0.2.0_darwin_amd64.tar.gz"
+      sha256 "c1e04b43bd70ab088194953c11038695b4bdb5857b7a3f4b2f76e5677f01a0d0"
 
       def install
         bin.install "lazypg"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rebelice/lazypg/releases/download/v0.1.0/lazypg_0.1.0_darwin_arm64.tar.gz"
-      sha256 "9a8ef839fa859b494bddcafe92de531b44850425e36ffec7433cba72259d7365"
+      url "https://github.com/rebelice/lazypg/releases/download/v0.2.0/lazypg_0.2.0_darwin_arm64.tar.gz"
+      sha256 "4a5c8e995c933c50b3bb4bed4af060e7175623ce773aa4aa232ce16a0711d7c7"
 
       def install
         bin.install "lazypg"
@@ -29,15 +29,15 @@ class Lazypg < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rebelice/lazypg/releases/download/v0.1.0/lazypg_0.1.0_linux_amd64.tar.gz"
-      sha256 "b0e9ab8c023333cb3a6d9bca753e6c9b293bdac5faeb19e186164d3c7fc9edb3"
+      url "https://github.com/rebelice/lazypg/releases/download/v0.2.0/lazypg_0.2.0_linux_amd64.tar.gz"
+      sha256 "27ecd9fcc9a1a354776e7c849ed2b97235c9d63a510a50326dd4b337e947a5de"
       def install
         bin.install "lazypg"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rebelice/lazypg/releases/download/v0.1.0/lazypg_0.1.0_linux_arm64.tar.gz"
-      sha256 "11f1958a8ca4f2bbac82c0b8b56cfd302cd404a7dc85d88f1bed2a9b670a1719"
+      url "https://github.com/rebelice/lazypg/releases/download/v0.2.0/lazypg_0.2.0_linux_arm64.tar.gz"
+      sha256 "461671351b6c9957f1b598dad2c7c43b9e38832ada7f3325f76f249d0fcaacae"
       def install
         bin.install "lazypg"
       end
